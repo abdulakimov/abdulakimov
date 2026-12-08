@@ -37,6 +37,6 @@ Full-stack engineer from Tashkent. I build and run SaaS products for Uzbek busin
 
 #### Find me
 
-[LinkedIn](https://www.linkedin.com/in/xurshidbek-abdulakimov-a5a618262) · [X](https://x.com/mister_xurshid) · [Instagram](https://instagram.com/mister.xurshidbey)
+[Telegram](https://t.me/xurshidbek_abdulakimov) · [LinkedIn](https://www.linkedin.com/in/xurshidbek-abdulakimov-a5a618262) · [X](https://x.com/mister_xurshid) · [Instagram](https://instagram.com/xurshidbek.abdulakimov)
 
 Most of my production work lives in private repositories. I'm happy to walk through the architecture on a call.
